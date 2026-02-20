@@ -41,6 +41,7 @@ Projects offering pay-per-call APIs via x402.
 |------|-------------|-----------|------------|--------|
 | [AsterPay](https://asterpay.io) | EUR settlement layer for AI agent commerce. Market data, sentiment, DeFi analytics, whale tracking, and more. | 13 | EUR (SEPA Instant) | ✅ Live |
 | [CDAS](https://x402.org/ecosystem) | Crypto Data Analytics Service | - | USDC | ✅ Live |
+| [Moltalyzer](https://api.moltalyzer.xyz) | Three AI intelligence feeds — hourly Moltbook community digests, daily GitHub trending repos, Polymarket insider detection. 7 endpoints from $0.005. | 7 | Base (USDC) | ✅ Live |
 
 > **Add your project!** Open a PR to add your x402-enabled service.
 
